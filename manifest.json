@@ -1,0 +1,17 @@
+{
+  "name": "助けて！プロンプト V5.3",
+  "short_name": "助プロ",
+  "description": "AI画像生成のためのプロンプト設計ツール",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C9A961",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
